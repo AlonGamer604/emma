@@ -1,7 +1,81 @@
-<video autoplay muted loop width="800">
-  <source src="mi_video.mp4" type="video/mp4">
-  Tu navegador no soporta video.
-</video>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feliz 14 de Febrero</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: black;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      text-align: center;
+      padding: 20px;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      color: pink;
+      text-shadow: 0 0 10px hotpink;
+    }
+
+    p {
+      font-size: 1.2rem;
+      margin-bottom: 20px;
+      color: #ffd6e8;
+    }
+
+    video {
+      width: 80%;
+      max-width: 800px;
+      border-radius: 20px;
+      box-shadow: 0 0 25px rgba(255, 105, 180, 0.7);
+    }
+
+    /* 📱 Ajuste para celulares */
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 1.8rem;
+      }
+
+      p {
+        font-size: 1rem;
+      }
+
+      video {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>💖 Feliz 14 de Febrero 💖</h1>
+  <p>Para mi pendejo favorito Emma 😘</p>
+
+  <video autoplay muted loop playsinline>
+    <source src="mi_video.mp4" type="video/mp4">
+    Tu navegador no soporta video.
+  </video>
+
+</body>
+</html>
+
+
 
 
 
